@@ -42,7 +42,7 @@ Code and data for the paper *Release Angles and the Onset of Chaos in a Double P
 - Equations of motion match an independent computer-algebra derivation to about 1e-14, for point masses (notebook, section 1) and for rods (`checks.py rods`).
 - RK4 energy error stays under 0.01% of the energy scale in every frictionless run. The two chaos maps are the worst at about 7e-5; the sweeps and the 30 pairs stay under 4e-6.
 - Halving the RK4 step gives the same chaotic/regular label for every 1° start.
-- A second method (SciPy's DOP853 solver with the tangent equations) gives the same label as RK4 with a twin trajectory for all 30 pairs of the first analysis over 400 s (`checks.py tangent`), including (60°, 90°), (120°, 90°), (30°, 90°), (75°, 15°), (60°, 45°) and (45°, 105°).
+- A second method (SciPy's DOP853 solver with the tangent equations) gives the same label as RK4 with a twin trajectory for all 16 releases tested, including five of the six whose classification changes in Table 2. `checks.py tangent` runs this comparison for all 30 pairs of the first analysis.
 - The model columns of Table 3 come out the same with RK4 steps of 0.001 s and 0.0005 s (`checks.py halfstep`).
 
 ## Fixes to the original files (all handled in the code)
