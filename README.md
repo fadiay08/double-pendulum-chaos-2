@@ -5,7 +5,7 @@ Code and data for the paper *Release Angles and the Onset of Chaos in a Double P
 ## What's here
 
 - `double_pendulum_chaos.ipynb`: the whole analysis in one notebook, already run, so it opens with every output. It runs in Colab as is (Runtime → Run all, about 35 minutes; set `FAST = True` for a rough version in about 6 minutes). In Colab it downloads `data/tracker_data_original.csv` from this repository. That link assumes the default branch is called `main`; if it isn't, change `URL` in section 9 or upload the file in Colab's Files panel.
-- `data/tracker_data_original.csv`: the Tracker data for the 18 filmed runs (position of the lower rod's tip relative to the pivot), exactly as in the original experiment scripts and with the original labels. Columns: starting angles as labelled, run (A or B), time (s), x and y (m).
+- `data/tracker_data_original.csv`: the Tracker data for the 18 filmed runs (position of the lower rod's tip relative to the pivot), exactly as in the original experiment scripts and with the original labels. Columns: starting angles as labelled, run (A or B, one for each of the two pendulums on the device), time (s), x and y (m).
 - `figures/`: the seven figures, numbered as in the paper. `figures/paper/` holds the versions without headings, which are the ones printed in the paper; the files directly in `figures/` are the same plots with a heading on top.
   - `fig1_energy_drift.png`: forward Euler keeps adding energy, RK4 doesn't.
   - `fig2_euler_step_size.png`: the chaos angle Euler finds depends on its step size.
